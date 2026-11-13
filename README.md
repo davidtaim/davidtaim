@@ -37,8 +37,7 @@
 ## 📫 Get in Touch
 
 - 🌐 Website: [codelany.dev](https://codelany.dev)
-- 💼 LinkedIn: [your-username](https://linkedin.com/in/your-username)
-- ✉️ Email: you@email.com
+- ✉️ Email: davidtaim@hotmail.com
 
 ---
 
