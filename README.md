@@ -9,10 +9,10 @@
 | Area | Technologies |
 |------|--------------|
 | **Backend** | PHP (Magento 2, CakePHP, Tempest PHP), C# / .NET |
-| **Database** | PostgreSQL |
+| **Database** | PostgreSQL, SQL Server, MySQL, SQLite |
 | **Cloud** | AWS (S3, EC2) |
-| **Frontend** | Bootstrap 5.3, CSS |
-| **Environment** | Linux · Hyprland · kitty · Waybar |
+| **Frontend** | TailwindCSS, Bootstrap 5.3, CSS |
+| **Environment** | Linux(Debian, Ubuntu, Arch) · Hyprland |
 
 ---
 
